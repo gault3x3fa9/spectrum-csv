@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spectrum-csv"
+version = "0.1.0"
+description = "Parse and analyze hackrf_sweep and rtl_power spectrum CSVs: multi-format parser, noise floor, peak detection, optional waterfall."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["sdr", "hackrf", "rtl-sdr", "spectrum", "csv", "analysis"]
+authors = [{ name = "gault3x3fa9" }]
+
+[project.urls]
+Homepage = "https://github.com/gault3x3fa9/spectrum-csv"
+
+[project.scripts]
+spectrum-csv = "spectrum_csv.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["spectrum_csv*"]
